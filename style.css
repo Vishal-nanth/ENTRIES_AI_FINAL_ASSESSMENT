@@ -1,0 +1,86 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  color: #333;
+}
+
+header {
+  background: #000000;
+  color: white;
+  padding: 16px 24px;
+}
+
+main {
+  max-width: 1000px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+
+#form-section {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 24px;
+}
+#form-section input,#form-section select {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 8px 4px 0 0;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:first-of-type {
+  background: #1a1a2e;
+  color: white;
+}
+#search {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+table {
+  width: 100%;
+  background: white;
+  border-collapse: collapse;
+  border-radius: 8px;
+  overflow: hidden;
+}
+th {
+  background: #1a1a2e;
+  color: white;
+  padding: 12px;
+  text-align: left;
+}
+td {
+  padding: 10px 12px;
+  border-bottom: 1px solid #eee;
+}
+tr:hover {
+  background: #f9f9f9;
+}
+.edit-btn {
+  background: #f0a500;
+  color: white;
+}
+.del-btn {
+  background: #e74c3c;
+  color: white;
+}

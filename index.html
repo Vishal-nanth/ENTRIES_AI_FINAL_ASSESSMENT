@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Employee Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Employee Management System</h1>
+    </header>
+ <main>
+   <section id="form-section">
+   <h2 id="form-title">Add Employee</h2>
+   <input type="hidden" id="edit-id">
+   <input type="text" id="name" placeholder="Name" required>
+   <input type="email" id="email" placeholder="Email" required>
+   <select id="department"></select>
+    <input type="number" id="salary" placeholder="Salary">
+   <input type="date" id="joining_date">
+   <button onclick="saveEmployee()">Save</button>
+   <button onclick="resetForm()">Cancel</button>
+   </section>
+ <section id="table-section">
+ <input type="text" id="search"
+ placeholder="Search by name..." oninput="filterTable()">
+ <table>
+ <thead>
+ <tr>
+   <th>Name</th><th>Email</th><th>Department</th>
+   <th>Salary</th><th>Joining Date</th><th>Actions</th>
+ </tr>
+ </thead>
+ <tbody id="emp-table"></tbody>
+ </table>
+ <p id="empty-msg" style="display:none">No employees found.</p>
+ </section>
+ </main>
+ <script src="app.js"></script>
+</body>
+</html>
